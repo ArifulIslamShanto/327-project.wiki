@@ -1,0 +1,1 @@
+[ER diagram and DB schema](https://app.slack.com/client/TTFJNPVUP/CUR5GMM9A)
